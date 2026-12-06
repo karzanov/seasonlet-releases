@@ -9,7 +9,7 @@
       <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <description><![CDATA[Seasonlet теперь на 20 языках и сам выбирает язык системы. Новый значок. В Настройках появился необязательный расширенный режим: с разрешением «Универсальный доступ» снег и коты точнее следят за окнами и Dock.]]></description>
-      <enclosure url="https://github.com/djsasha127/seasonlet-releases/releases/download/v2.1.0-260/Seasonlet.zip" length="32929983" type="application/octet-stream" sparkle:edSignature="qyLQFWJV+jCA6NpiLFgZomuvRlZMwut1nxh17OeRdtFncQ5UtnByc15WSvvMm4XsVKulkJZvLyEIHLnKTI7sDg=="/>
+      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.1.0-260/Seasonlet.zip" length="32929983" type="application/octet-stream" sparkle:edSignature="qyLQFWJV+jCA6NpiLFgZomuvRlZMwut1nxh17OeRdtFncQ5UtnByc15WSvvMm4XsVKulkJZvLyEIHLnKTI7sDg=="/>
     </item>
   </channel>
 </rss>
