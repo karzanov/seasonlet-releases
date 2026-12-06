@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Seasonlet</title>
+    <item>
+      <title>Seasonlet 2.1.0</title>
+      <pubDate>Mon, 07 Dec 2026 00:11:25 +1100</pubDate>
+      <sparkle:version>260</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Seasonlet теперь на 20 языках и сам выбирает язык системы. Новый значок. В Настройках появился необязательный расширенный режим: с разрешением «Универсальный доступ» снег и коты точнее следят за окнами и Dock.]]></description>
+      <enclosure url="https://github.com/djsasha127/seasonlet-releases/releases/download/v2.1.0-260/Seasonlet.zip" length="32929983" type="application/octet-stream" sparkle:edSignature="qyLQFWJV+jCA6NpiLFgZomuvRlZMwut1nxh17OeRdtFncQ5UtnByc15WSvvMm4XsVKulkJZvLyEIHLnKTI7sDg=="/>
+    </item>
+  </channel>
+</rss>
