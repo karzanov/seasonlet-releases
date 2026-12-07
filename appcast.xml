@@ -3,13 +3,13 @@
   <channel>
     <title>Seasonlet</title>
     <item>
-      <title>Seasonlet 2.1.1</title>
-      <pubDate>Mon, 07 Dec 2026 10:07:07 +1100</pubDate>
-      <sparkle:version>265</sparkle:version>
-      <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+      <title>Seasonlet 2.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 11:20:38 +1100</pubDate>
+      <sparkle:version>272</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Расширенный режим теперь легко найти и включить: он в начале Настроек и в меню снежинки, а пока ты в Системных настройках, рядом висит подсказка, что нажать, и сама исчезает, когда всё готово.]]></description>
-      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.1.1-265/Seasonlet.zip" length="33054601" type="application/octet-stream" sparkle:edSignature="8+YHFrAZRIANWSwcoPEp6e+SWy4pzUZciq5cl15+EJNMq+xsId+/JWf+/8ijVJ4lUH+RZZaKcZ6Fs45loxfbBQ=="/>
+      <description><![CDATA[Кот теперь приходит к окну, в котором ты долго работаешь, а когда переключаешься, коты оглядываются. С расширенным режимом коты садятся точно на значки в Dock, снег сразу слетает с закрытого окна, а кот иногда подходит посмотреть, где ты печатаешь.]]></description>
+      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.2.0-272/Seasonlet.zip" length="33113022" type="application/octet-stream" sparkle:edSignature="QbUeeGblj5cnAsIUJHAsK0EYIykHbn3E5cvbMeJ4qu7s39AQGP35KStwd7VVcd6LjKVZf42C3nj4Ukupj2RxDA=="/>
     </item>
   </channel>
 </rss>
