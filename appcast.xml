@@ -3,13 +3,13 @@
   <channel>
     <title>Seasonlet</title>
     <item>
-      <title>Seasonlet 2.3.2</title>
-      <pubDate>Mon, 14 Dec 2026 22:00:59 +1100</pubDate>
-      <sparkle:version>308</sparkle:version>
-      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+      <title>Seasonlet 2.3.3</title>
+      <pubDate>Mon, 14 Dec 2026 23:12:13 +1100</pubDate>
+      <sparkle:version>310</sparkle:version>
+      <sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Праздники с ёлкой, подарками и гирляндой, снегоуборщик чистит все окна сразу и аккуратно ссыпает снег, коты лучше переходят на второй монитор. Seasonlet теперь работает 3 дня бесплатно, дальше нужен код покупки.]]></description>
-      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.3.2-308/Seasonlet.zip" length="58747506" type="application/octet-stream" sparkle:edSignature="dBb81FqXn8FKell7PrIiBjPM5vypZrNVmv1TH4BBQKvYqisKV8LOztiTu1KKdf0s1NhJ3Slys3oNNIkGkBvHCw=="/>
+      <description><![CDATA[Окно с кодом стало понятнее: значок, цена как на сайте и ссылка «Потерял код?», которая пришлёт его ещё раз.]]></description>
+      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.3.3-310/Seasonlet.zip" length="58751121" type="application/octet-stream" sparkle:edSignature="0UzCLs3E56FkuyY0tW2PAFyrSwIapZelU+/sNk/f2uwLqqqy+UGb8nNSYVTyzLNSVe2bwxIuszcKzLauhD0nBw=="/>
     </item>
   </channel>
 </rss>
