@@ -3,13 +3,13 @@
   <channel>
     <title>Seasonlet</title>
     <item>
-      <title>Seasonlet 2.3.0</title>
-      <pubDate>Mon, 14 Dec 2026 13:55:26 +1100</pubDate>
-      <sparkle:version>303</sparkle:version>
-      <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
+      <title>Seasonlet 2.3.2</title>
+      <pubDate>Mon, 14 Dec 2026 22:00:59 +1100</pubDate>
+      <sparkle:version>308</sparkle:version>
+      <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[Праздники с 14 декабря по 14 января: ёлка с подарками у Dock, гирлянда на окнах, коты в колпаках играют с шариками и иногда роняют ёлку, рождественская музыка и салют в новогоднюю полночь. Всё это настраивается во вкладке «Праздники». А ещё коты нарисованы заново и двигаются плавнее.]]></description>
-      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.3.0-303/Seasonlet.zip" length="58638094" type="application/octet-stream" sparkle:edSignature="3p6eMv1K3pr504m+KOqnLQzzJF4UwXIILVbYInppg8gjTEBZ5lWdIWn+/5IR82REHfcUvJqcqXNW6kJ6/Nc8DQ=="/>
+      <description><![CDATA[Праздники с ёлкой, подарками и гирляндой, снегоуборщик чистит все окна сразу и аккуратно ссыпает снег, коты лучше переходят на второй монитор. Seasonlet теперь работает 3 дня бесплатно, дальше нужен код покупки.]]></description>
+      <enclosure url="https://github.com/karzanov/seasonlet-releases/releases/download/v2.3.2-308/Seasonlet.zip" length="58747506" type="application/octet-stream" sparkle:edSignature="dBb81FqXn8FKell7PrIiBjPM5vypZrNVmv1TH4BBQKvYqisKV8LOztiTu1KKdf0s1NhJ3Slys3oNNIkGkBvHCw=="/>
     </item>
   </channel>
 </rss>
